@@ -1,0 +1,19 @@
+INFO:     Started server process [100484]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:__main__:Proxying request to http://localhost:8004/v1/chat/completions with 2 merged messages.
+INFO:httpx:HTTP Request: POST http://localhost:8004/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     172.18.0.3:38912 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:__main__:Proxying request to http://localhost:8004/v1/chat/completions with 4 merged messages.
+INFO:httpx:HTTP Request: POST http://localhost:8004/v1/chat/completions "HTTP/1.1 400 Bad Request"
+ERROR:__main__:Target server error: 400 - {"error":{"message":"This model's maximum context length is 2048 tokens. However, you requested 4308 tokens (4308 in the messages, None in the completion). Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}}
+INFO:     172.18.0.3:35576 - "POST /v1/chat/completions HTTP/1.1" 400 Bad Request
+INFO:__main__:Proxying request to http://localhost:8004/v1/chat/completions with 4 merged messages.
+INFO:httpx:HTTP Request: POST http://localhost:8004/v1/chat/completions "HTTP/1.1 400 Bad Request"
+ERROR:__main__:Target server error: 400 - {"error":{"message":"This model's maximum context length is 2048 tokens. However, you requested 4316 tokens (4316 in the messages, None in the completion). Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}}
+INFO:     172.18.0.3:50294 - "POST /v1/chat/completions HTTP/1.1" 400 Bad Request
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [100484]

@@ -1,0 +1,17 @@
+lancedb
+pandas
+pyarrow
+pillow
+fastapi
+uvicorn
+torch
+scipy
+soundfile
+phonemizer
+munch
+transformers
+sse-starlette
+starlette-context
+pydantic-settings
+loguru
+misaki[en]
